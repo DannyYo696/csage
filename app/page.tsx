@@ -8,9 +8,9 @@ import Link from "next/link"
 const heroSlides = [
   {
     image: "/african-business-professionals-collaborating-in-mo.jpg",
-    title: "Building Global Businesses in Africa",
+    title: "Building Africa-Led Global Businesses",
     description:
-      "With a strategic presence across the fintech, agribusiness, finance, FMCG, and healthcare sectors, we are shaping the future of Africa with a steadfast vision of prosperity and sustainable development.",
+      "We operate and scale businesses across fintech, financial services, agribusiness, FMCG, and healthcare, creating long-term value, prosperity, and sustainable growth in Africa and global markets. ",
     cta: "Discover Our Vision",
     link: "/about",
   },

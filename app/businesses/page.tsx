@@ -53,7 +53,7 @@ const businesses = [
 
 const fintechBrands = [
   { name: "ErcasPay", logo: "https://raw.githubusercontent.com/DannyYo696/svillage/020ff1ae5b3bb0c2920c0e5492f837030df8b927/ercas.webp", url: "https://ercas.ng", },
-  { name: "Kolomoni", logo: "https://raw.githubusercontent.com/DannyYo696/svillage/2b2f21efc5ff64eb4f6b99eed5a648a83b969d0d/kolomonilogo.webp", url:"https://kolomonimfb.com/" },
+  { name: "Kolomoni", logo: "https://raw.githubusercontent.com/DannyYo696/svillage/b1a3007332ca0d63b00fccc0cca7536b5ec83d16/KM%20Logo%20Blue.png", url:"https://kolomonimfb.com/" },
   { name: "Tiki", logo: "https://raw.githubusercontent.com/DannyYo696/svillage/2d84cc5e2ff7790841b9b185e060219de74e2c2b/tblue.png", url:"https://tikibykolomoni.com/" },
   
 ]
@@ -68,6 +68,11 @@ const healthcareBrands = [
   {
     name: "Best Western Hospital",
     logo: "https://raw.githubusercontent.com/DannyYo696/svillage/5106b8decc4f888f7eec06c8640b389ebfc62b4c/bestwestern-logo.png",
+    url: "https://www.instagram.com/bestwesternhospital/?hl=en",
+  },
+  {
+    name: "Victory Medical Hospital",
+    logo: "https://raw.githubusercontent.com/DannyYo696/svillage/ca7f6b4a59f09f98465988a5a1c197a62b1ea729/victory-medical.webp",
     url: "https://www.instagram.com/bestwesternhospital/?hl=en",
   },
 ]
@@ -335,7 +340,7 @@ export default function BusinessesPage() {
     alt={brand.name}
     className="
       h-6 md:h-7 w-auto
-      grayscale opacity-70
+     
       hover:opacity-100 hover:grayscale-0
       transition-all duration-300
     "
